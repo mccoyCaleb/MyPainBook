@@ -59,4 +59,10 @@ window.JOURNAL_ENTRIES = [
     description: 'just another week',
     mode: 'text'
   }, 
+  {
+    name: 'journal 9 text 11/19/26',
+    file: 'journal9.txt',
+    description: 'just another week',
+    mode: 'text'
+  }, 
 ];
