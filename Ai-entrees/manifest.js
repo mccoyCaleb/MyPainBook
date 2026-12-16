@@ -41,4 +41,10 @@ window.AI_ENTRIES = [
     description: 'This is my AI log entry for fixing the student and teacher portal lesson flow',
     mode: 'text'
   },
+  {
+    name: 'Course host ai long entry',
+    file: 'MyHolyAiUsage.txt',
+    description: 'This is my AI log entry for alot that has been done with course host',
+    mode: 'text'
+  },
 ];

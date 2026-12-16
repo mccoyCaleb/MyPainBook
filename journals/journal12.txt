@@ -1,0 +1,5 @@
+week of 12/4/26
+I continued to work on the fetures, adding a code button, this will
+allow for the ai to make more for the pages, and css so they can make
+better designs, the buttons were my thing allowing them to add stuff
+to the website, but the ai does its own thing

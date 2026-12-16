@@ -66,7 +66,7 @@ window.JOURNAL_ENTRIES = [
     mode: 'text'
   }, 
   {
-    name: 'journal 10 text 11/26/26',
+    name: 'journal 10 text 11/27/26',
     file: 'journal10.txt',
     description: 'just another week',
     mode: 'text'
@@ -74,6 +74,18 @@ window.JOURNAL_ENTRIES = [
   {
     name: 'journal 11 text 10/23/26',
     file: 'journal11.txt',
+    description: 'just another week',
+    mode: 'text'
+  }, 
+   {
+    name: 'journal 12 text 12/4/26',
+    file: 'journal12.txt',
+    description: 'just another week',
+    mode: 'text'
+  }, 
+   {
+    name: 'journal 13 text 12/11/26',
+    file: 'journal13.txt',
     description: 'just another week',
     mode: 'text'
   }, 

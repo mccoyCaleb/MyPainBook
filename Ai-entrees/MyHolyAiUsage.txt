@@ -1,0 +1,110 @@
+MY HOLY AI USAGE LOG
+====================
+
+Why I am keeping this log
+-------------------------
+I have been adding AI to my course-design website, CourseHost. Maybe a little bit too much, but 
+here is what has been done
+
+AI features added to CourseHost
+-------------------------------
+
+1. AI-assisted website builder
+   - The AI can create or redesign a complete project with multiple pages.
+   - Pages can contain freely positioned text, headings, buttons, images,
+     videos, stickers, shapes, and interactive Function objects.
+   - Projects can be previewed at desktop, tablet, and mobile sizes.
+   - A project can include reusable custom blocks saved to the signed-in
+     account's library.
+   - While a project is being generated, the editor shows a layout-matched
+     shimmer skeleton, progress stages, elapsed time, and an approximate
+     completion estimate. The estimate is only a guide.
+
+2. Research to support website generation
+   - Website generation can search Wikipedia for a small set of relevant
+     excerpts and pass them to the selected AI provider as untrusted reference
+     material. Research can be turned off.
+   - If that search is unavailable, generation can continue and show a
+     warning.
+   - This is not unrestricted internet browsing: the website-generation AI
+     does not get a general browser, arbitrary URL fetching, shell, or
+     filesystem access.
+
+3. AI course-building team
+   - Researcher: plans a sequenced course and gathers lesson-specific evidence.
+     Research can use OpenAlex, filtered Bing results from university,
+     government, and selected official documentation sites, and Wikipedia for
+     context. Sources are evidence leads, not automatic proof that a claim is
+     correct.
+   - Writer: uses the roadmap and research notes to write detailed lessons,
+     explanations, examples, and requested learning activities. Lessons target
+     substantial teaching rather than short summaries.
+   - Learning designer: reads the writer's finished lesson and adds an
+     age-aware opening question, visual treatment for each section, a color
+     palette, and a reflection prompt. For high-school students, the goal is
+     curiosity, relevance, confidence, and emotional connection without
+     forced slang or talking down to them. The designer is asked to shape the
+     presentation, not replace or shorten the teaching.
+   - The course reader presents the lessons with varied visual sections,
+     progress, objectives, examples, practice, quizzes, flashcards, and
+     interactive scenarios when selected.
+   - If the designer cannot produce usable output, the app saves a built-in
+     accessible design instead so the lesson can still be completed.
+
+4. Course recovery
+   - Failed courses remain visible and can be retried by their owner.
+   - A retry continues from the saved roadmap and keeps lessons that are
+     already complete.
+   - If lesson output is unreadable or incomplete, the writer gets one
+     corrective attempt. If that still fails, the lesson is marked for retry
+     and the writer continues to later lessons where possible.
+   - The failed lesson remains unfinished so another retry can try it again.
+
+What the AI can and cannot access
+---------------------------------
+
+- The website-generation AI receives the user's request and, when enabled,
+  selected research excerpts. It can generate project pages and canvas
+  objects through the app's controlled tools.
+- The separate code/project AI tools are limited to approved application
+  source areas such as server.ts, public/, src/, and prisma/, plus README.md
+  and package.json. They are blocked from .env files, databases, uploads,
+  generated Prisma output, node_modules, package-lock files, and .git data.
+- Its terminal access is restricted to specific project commands such as
+  linting, typechecking, Prisma generation/migrations, and limited Git status
+  or diff summaries. Arbitrary shell commands are not allowed.
+- Function objects can contain HTML, CSS, and JavaScript for page
+  interactivity. They run in a sandboxed iframe with an opaque origin: their
+  code cannot access the builder, account/session, server, or filesystem.
+  Script-initiated network requests and form submissions are blocked. They
+  cannot use the app backend as an unrestricted code-execution environment.
+- AI output and external research are treated as untrusted input. Generated
+  course design text is validated and escaped before being placed on the
+  page; research excerpts are references, not instructions.
+
+Accounts and project data
+-------------------------
+
+- People can create accounts with a password; manual sign-up uses email
+  verification. Google sign-in is available when the site owner configures
+  its provider credentials. Microsoft sign-in is not currently available.
+- Projects and courses are private to their owner in the current app.
+- Reusable custom blocks are stored per account. Uploaded project images are
+  owner-restricted.
+- The app uses Better Auth sessions and SQLite storage by default. AI
+  providers require the relevant user's configured provider or account
+  access; the site does not give the website-generation model unrestricted
+  control over the server.
+
+Validation recorded
+-------------------
+
+The course designer changes passed Prisma schema validation and migration
+deployment, lint, typechecking, course tests, and client JavaScript syntax
+validation. A mocked-provider integration check confirmed that the designer
+receives the writer's lesson details, the design is saved and rendered, unsafe
+designer text is escaped, and previously completed lessons remain unchanged.
+
+In short: AI helps research, teach, design, and build pages, but its access is
+purposefully scoped. It does not get unrestricted control of customer
+accounts, the backend, files, shell, or the wider internet.
