@@ -1,0 +1,21 @@
+11/13/26
+this was our planning week.
+but instead of doing a little online personality quiz thing,
+me and aparently a small group of other students the corner 
+of the room desided to do our own side quests, instead of 
+continuing the old cyber website I choose to work on 
+somthing new, and this was the week we were supposed to 
+brain storm along with other ideas, but I quickly found out
+what i wanted to do which was a weird idea, the whole
+idea was to make a website that uses ai or allows other
+people to make their own courses to teach anything or
+do anything, now i thing that has already been done with
+websites like coursea or udemy, or many websites, but I
+guess my idea was to mostly use ai to allow for students
+to design there own personalized website to study ap or 
+really any course and design it to their own needs allowing
+the ai to design a course that is both interactive to the 
+student and flexable to teach any student at any level based 
+on their needs. And thats where i came up with course host.
+but the project was only getting started andnot much work
+was done other then the base template for the website.

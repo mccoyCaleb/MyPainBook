@@ -1,6 +1,8 @@
 10/23/26
 make up journal, these are apart of the journals i didnt write for what ever reason,
 mostly and probably because i must of have forgot.
-but this was the end of the cs for good challenge, i was finishing up my website, adding 
-finishing touches, making it look good and presentable, adding background, and making the 
-css of the website better and more interactive, also writing the stuff to submit it
+but this was about 2 weeks out from the submission of the cs for good project, 
+this is when I was still making adjustments to the website, mostly redisigning it
+now that i got the course content in. during this week i checked my git hub to see 
+that i made allot of css changes mostly to the home page and so along with css
+comes html changes.

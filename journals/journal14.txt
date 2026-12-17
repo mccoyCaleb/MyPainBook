@@ -1,0 +1,12 @@
+10/30/26
+so I am coming back yet again to make up journals
+this was the week voming up to the cs for good submission on noveber 4th
+during this week it was mostly redisgns including a basic login page for the
+students and teachers. everything was loclally stored now and wasnt a button 
+to switch between pages now.
+along with that i added the assignment system so that teachers could assign 
+students from a certain class a module to be due by any date they wanted
+but also now that I have reflected on my website now that it is december
+I realized this was really not needed and that the website should of been
+the collection of course content for students to review with and teachers 
+to use as a source to better teach the course content
