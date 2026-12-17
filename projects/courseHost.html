@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <link rel="stylesheet" href="../css/styles.css">
+   <link rel="stylesheet" href="../css/style2CyberAc.css">
+</head>
+<body>
+<div class="header">
+<h1>Caleb McCoys website</h1><div class ="back"><button onclick="window.location.href='../projects.html'">back</button>
+</div>
+</div>
+
+<div class="project-layout">
+  <div class="project-carousel-panel">
+    <div class="slideshow">
+      
+
+      <div class="slideshow-wrapper">
+        <div class="slide active">
+          <iframe class="slide-frame" src="https://coursehost.mywebhoster.org/" title="CyberAcademy Secure Learning Platform" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-copy">
+    <h2>finals project</h2>
+   <p>My project courseHost uses computer science and AI to improve students lives</p>
+   <p>the website is meant to provide a place for students to make there own courses.</p>
+   <p>to teach themselves or study for a subject last second like the ap exam for any class.</p>
+   <p>It helps students build what ever they want or need for what ever class they need</p>
+   <p>they can make anything they want, they can learn anything they want, at their own pace.</p>
+   <p> note: the iframe might not look the greatest, but the actual site is nice</p>
+   <p> you should check it out at https://coursehost.mywebhoster.org/</p>
+
+  </div>
+</div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const slideButtons = Array.from(document.querySelectorAll('.slide-btn'));
+  let currentSlide = 0;
+
+  function showSlide(index) {
+    if (index >= slides.length) {
+      currentSlide = 0;
+    } else if (index < 0) {
+      currentSlide = slides.length - 1;
+    } else {
+      currentSlide = index;
+    }
+
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('active', i === currentSlide);
+    });
+
+    slideButtons.forEach((button, i) => {
+      button.classList.toggle('active', i === currentSlide);
+    });
+  }
+
+  document.getElementById('nextBtn').addEventListener('click', () => {
+    showSlide(currentSlide + 1);
+  });
+
+  document.getElementById('prevBtn').addEventListener('click', () => {
+    showSlide(currentSlide - 1);
+  });
+
+  slideButtons.forEach((button, index) => {
+    button.addEventListener('click', () => {
+      showSlide(index);
+    });
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowRight') {
+      showSlide(currentSlide + 1);
+    }
+
+    if (event.key === 'ArrowLeft') {
+      showSlide(currentSlide - 1);
+    }
+  });
+
+  showSlide(0);
+</script>
+</body>
+</html>

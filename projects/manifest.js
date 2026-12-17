@@ -40,5 +40,12 @@ window.PROJECT_ENTRIES = [
     description: 'Project notes for Website for CsForGood: CyberAcademy.',
     type: 'web',
     mode: 'html'
+  },
+   {
+    name: 'Website for final: course host',
+    file: 'courseHost.html',
+    description: 'Project notes for Website for final: course host.',
+    type: 'web',
+    mode: 'html'
   }
 ];
